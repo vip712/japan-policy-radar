@@ -59,6 +59,15 @@ a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 .cta h2{font-family:var(--serif);font-size:20px;margin-bottom:8px}
 .cta p{font-size:14px;color:var(--ink2);margin-bottom:14px}
 .cta a.btn{display:inline-block;background:var(--gold);color:#14100a;font-weight:800;padding:10px 24px;border-radius:2px}
+.cta form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.cta label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink2);font-weight:700}
+.cta label.full{grid-column:span 2}
+.cta input,.cta select,.cta textarea{background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:11px 14px;color:var(--ink);font-size:14.5px;font-family:var(--sans)}
+.cta input:focus,.cta select:focus,.cta textarea:focus{outline:none;border-color:var(--gold)}
+.cta textarea{min-height:110px;resize:vertical}
+.cta .submit{grid-column:span 2;background:var(--gold);border:0;border-radius:2px;padding:13px;font-weight:800;cursor:pointer;color:#14100a;font-size:15px}
+.cta .mail-alt{grid-column:span 2;font-size:13px;color:var(--muted);margin:0}
+@media(max-width:640px){.cta form{grid-template-columns:1fr}.cta label.full,.cta .submit,.cta .mail-alt{grid-column:span 1}}
 footer{margin-top:40px;border-top:4px double var(--gold);padding:24px 0 42px;color:var(--muted);font-size:12.5px;text-align:center}
 footer p{margin-bottom:8px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.card.featured h2{font-size:27px}}
@@ -101,9 +110,23 @@ footer p{margin-bottom:8px}
   <div class="grid" id="grid"></div>
 
   <section class="cta">
-    <h2 data-i18n="cta_title">你的签证/永住/归化计划受影响吗？</h2>
-    <p data-i18n="cta_sub">政策收紧期，个案判断比通用信息重要。吉源株式会社提供中日双语咨询与行政书士协作的个案方案。</p>
-    <a class="btn" href="https://jppp.jp/" target="_blank" rel="noopener" data-i18n="cta_btn">咨询吉源株式会社 →</a>
+    <h2 data-i18n="cta_title">咨询 / 反馈</h2>
+    <p data-i18n="cta_sub">填写下表提交咨询，或直接发邮件。带 * 为必填。</p>
+    <form id="consult-form">
+      <label><span data-i18n="f_name">全名 *</span><input type="text" id="f-name" required autocomplete="name"></label>
+      <label><span data-i18n="f_phone">手机号 *</span><input type="tel" id="f-phone" required autocomplete="tel"></label>
+      <label><span data-i18n="f_email">Email *</span><input type="email" id="f-email" required autocomplete="email"></label>
+      <label><span data-i18n="f_cat">咨询类别 *</span>
+        <select id="f-cat" required>
+          <option value="keiei"></option><option value="eiju"></option><option value="kika"></option>
+          <option value="tokutei"></option><option value="visa"></option><option value="tax"></option>
+          <option value="property"></option><option value="business"></option><option value="life"></option>
+          <option value="other"></option>
+        </select></label>
+      <label class="full"><span data-i18n="f_msg">咨询内容 *</span><textarea id="f-msg" required></textarea></label>
+      <button type="submit" class="submit" data-i18n="f_submit">提交咨询</button>
+      <p class="mail-alt"><span data-i18n="f_mail">也可以直接发邮件到</span> <a href="mailto:ysgi@ysgi.co.jp">ysgi@ysgi.co.jp</a></p>
+    </form>
   </section>
 
   <section class="about">
@@ -131,19 +154,19 @@ const I18N={
 zh:{title:'日本政策雷达',tagline:'签证 · 永住 · 归化 — 政策变化，第一时间核实',latest:'最新动态',updated:'更新于',
  ks_title:'🔍 政策搜索引擎',ks_sub:'在全网索引中搜索日本签证与移民政策，一次最多 50 条。',ks_ph:'例如：経営管理ビザ 資本金 3000万円',ks_btn:'搜索',
  ks_searching:'搜索中…',ks_found:'找到 {n} 条结果',ks_none:'没有找到结果。',ks_error:'搜索失败（{e}），稍后再试。',sources:'来源',
- cta_title:'你的签证/永住/归化计划受影响吗？',cta_sub:'政策收紧期，个案判断比通用信息重要。吉源株式会社提供中日双语咨询与行政书士协作的个案方案。',cta_btn:'咨询吉源株式会社 →',
+ cta_title:'咨询 / 反馈',cta_sub:'你的签证、永住、归化或经营计划受政策变化影响吗？填写下表提交咨询，带 * 为必填。',f_name:'全名 *',f_phone:'手机号 *',f_email:'Email *',f_cat:'咨询类别 *',f_msg:'咨询内容 *',f_submit:'提交咨询',f_mail:'也可以直接发邮件到',other:'其他',
  about_title:'关于日本政策雷达',about_p:'跟踪与在日外国人相关的日本政策：经营管理签证、永住许可、特定技能、归化、税务社保、房产置业、经营创业与生活权益。每条动态经 ≥2 家来源核实，中英日三语发布。本站为信息整理，不构成法律意见；个案请咨询行政书士等专业人士。',
  foot:'日本政策雷达 · Japan Policy Radar — 政策变化，第一时间核实',disclaimer:'免责声明：本站内容仅供信息参考，不构成法律意见。'},
 en:{title:'Japan Policy Radar',tagline:'Visas · Permanent Residence · Naturalization — verified first',latest:'Latest',updated:'Updated',
  ks_title:'🔍 Policy Search',ks_sub:'Search the web index for Japan visa and immigration policy, up to 50 results.',ks_ph:'e.g. Business Manager visa ¥30M capital',ks_btn:'Search',
  ks_searching:'Searching…',ks_found:'{n} results',ks_none:'No results.',ks_error:'Search failed ({e}). Try again later.',sources:'Sources',
- cta_title:'Does this affect your visa / PR / naturalization plan?',cta_sub:'In a tightening cycle, case-by-case judgment beats generic information. Yoshigen Co., Ltd. offers bilingual consulting with gyoseishoshi partners.',cta_btn:'Consult Yoshigen →',
+ cta_title:'Consultation / Feedback',cta_sub:'Does a policy change affect your visa, PR, naturalization or business plan? Fill in the form below. Fields marked * are required.',f_name:'Full name *',f_phone:'Mobile phone *',f_email:'Email *',f_cat:'Category *',f_msg:'Your message *',f_submit:'Submit',f_mail:'Or email us directly at',other:'Other',
  about_title:'About Japan Policy Radar',about_p:'Tracking Japanese policy for foreign residents: Business Manager visa, permanent residence, Specified Skilled Worker, naturalization, tax & social insurance, property, business and daily life. Every item verified by ≥2 sources, in Chinese, English and Japanese. Information only, not legal advice.',
  foot:'Japan Policy Radar — verified first',disclaimer:'Disclaimer: information only, not legal advice.'},
 ja:{title:'日本政策レーダー',tagline:'ビザ・永住・帰化 — 政策変更をいち早く検証',latest:'最新動向',updated:'更新',
  ks_title:'🔍 政策検索',ks_sub:'日本のビザ・入管政策をウェブ索引から検索、最大50件。',ks_ph:'例：経営管理ビザ 資本金 3000万円',ks_btn:'検索',
  ks_searching:'検索中…',ks_found:'{n}件の結果',ks_none:'結果がありません。',ks_error:'検索に失敗しました（{e}）。',sources:'出典',
- cta_title:'あなたのビザ・永住・帰化計画に影響は？',cta_sub:'厳格化の局面では、一般情報より個別判断が重要です。吉源株式会社は行政書士と連携し、中日バイリンガルで個別相談に応じます。',cta_btn:'吉源株式会社に相談 →',
+ cta_title:'ご相談・フィードバック',cta_sub:'政策変更があなたのビザ・永住・帰化・経営計画に影響しますか？下記フォームからご相談ください。* は必須項目です。',f_name:'氏名 *',f_phone:'携帯電話 *',f_email:'メール *',f_cat:'相談カテゴリ *',f_msg:'相談内容 *',f_submit:'送信する',f_mail:'メールでも受け付けています：',other:'その他',
  about_title:'日本政策レーダーについて',about_p:'在住外国人に関わる日本の政策を追跡：経営・管理ビザ、永住許可、特定技能、帰化、税・社会保険、不動産、経営・起業、生活。各項目は2つ以上の出典で検証し、中英日3言語で掲載。情報提供のみで、法的助言ではありません。',
  foot:'日本政策レーダー — 政策変更をいち早く検証',disclaimer:'免責事項：本サイトは情報提供のみで、法的助言ではありません。'}};
 let LANG=localStorage.getItem('jpr-lang')||'zh';
@@ -156,6 +179,7 @@ function setLang(l){LANG=l;localStorage.setItem('jpr-lang',l);
  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph');if(I18N[l][k])el.placeholder=I18N[l][k];});
  const loc=l==='zh'?'zh-CN':l==='ja'?'ja-JP':'en-US';
  document.getElementById('topbar-date').textContent=new Date().toLocaleDateString(loc,{year:'numeric',month:'long',day:'numeric',weekday:'long'});
+ document.querySelectorAll('#f-cat option').forEach(o=>{o.textContent=o.value==='other'?I18N[l].other:catName(o.value);});
  renderCats();renderGrid();}
 function catName(k){const c=CATS.find(c=>c.key===k);return c?c[LANG]:k;}
 function renderCats(){const box=document.getElementById('cats');box.innerHTML='';
@@ -189,6 +213,19 @@ async function ksSearch(ev){ev.preventDefault();const t=I18N[LANG];
  }catch(e){status.textContent=t.ks_error.replace('{e}',e.message||e);}
  finally{btn.disabled=false;}}
 document.getElementById('ks-form').addEventListener('submit',ksSearch);
+document.getElementById('consult-form').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ const name=document.getElementById('f-name').value.trim(),
+ phone=document.getElementById('f-phone').value.trim(),
+ email=document.getElementById('f-email').value.trim(),
+ catSel=document.getElementById('f-cat'),
+ cat=catSel.options[catSel.selectedIndex].textContent,
+ msg=document.getElementById('f-msg').value.trim();
+ if(!name||!phone||!email||!msg)return;
+ const subject='[日本政策雷达咨询] '+cat+' - '+name;
+ const body='全名: '+name+'\n手机号: '+phone+'\nEmail: '+email+'\n咨询类别: '+cat+'\n\n咨询内容:\n'+msg;
+ window.location.href='mailto:ysgi@ysgi.co.jp?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
 setLang(LANG);
 fetch('news.json').then(r=>r.json()).then(d=>{DATA=d;renderGrid();});
 </script>
