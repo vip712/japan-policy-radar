@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>日本政策雷达 Japan Policy Radar — 签证・永住・归化政策动态</title>
+<title>日本政策雷达 Japan Policy Radar — 签证・永住・税务・房产政策动态</title>
 <meta name="description" content="在日华人政策雷达：经营管理签证、永住许可、特定技能、归化要件的最新政策动态，中英日三语，每条经多家来源核实。Japan immigration policy radar in Chinese, English and Japanese.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0d14">
@@ -34,7 +34,7 @@ a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 .card{border-top:1px solid var(--rule);padding:20px 0 22px;display:flex;flex-direction:column;gap:9px}
 .card .meta{display:flex;justify-content:space-between;align-items:center}
 .badge{font-size:11.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
-.badge.eiju{color:var(--blue)}.badge.tokutei{color:var(--green)}.badge.kika{color:var(--accent)}.badge.visa{color:#f7931a}
+.badge.eiju{color:var(--blue)}.badge.tokutei{color:var(--green)}.badge.kika{color:var(--accent)}.badge.visa{color:#f7931a}.badge.tax{color:#e879f9}.badge.property{color:#38bdf8}.badge.business{color:#fbbf24}.badge.life{color:#34d399}
 .time{font-size:12px;color:var(--muted)}
 .card h2{font-family:var(--serif);font-size:20px;line-height:1.45;font-weight:800}
 .card p{font-size:14px;color:var(--ink2);flex:1;line-height:1.78}
@@ -108,7 +108,7 @@ footer p{margin-bottom:8px}
 
   <section class="about">
     <h2 data-i18n="about_title">关于日本政策雷达</h2>
-    <p data-i18n="about_p">跟踪日本出入国管理政策：经营管理签证、永住许可、特定技能与育成就劳、归化要件。每条动态经 ≥2 家来源核实，中英日三语发布。本站为信息整理，不构成法律意见；个案请咨询行政书士等专业人士。</p>
+    <p data-i18n="about_p">跟踪与在日外国人相关的日本政策：经营管理签证、永住许可、特定技能、归化、税务社保、房产置业、经营创业与生活权益。每条动态经 ≥2 家来源核实，中英日三语发布。本站为信息整理，不构成法律意见；个案请咨询行政书士等专业人士。</p>
   </section>
 </main>
 <footer><div class="wrap">
@@ -122,25 +122,29 @@ const CATS=[
  {key:'eiju',zh:'永住',en:'Permanent Residence',ja:'永住'},
  {key:'tokutei',zh:'特定技能',en:'Specified Skilled',ja:'特定技能'},
  {key:'kika',zh:'归化',en:'Naturalization',ja:'帰化'},
- {key:'visa',zh:'签证政策',en:'Visa Policy',ja:'ビザ政策'}];
+ {key:'visa',zh:'签证政策',en:'Visa Policy',ja:'ビザ政策'},
+ {key:'tax',zh:'税务社保',en:'Tax & Social Insurance',ja:'税・社会保険'},
+ {key:'property',zh:'房产置业',en:'Property',ja:'不動産'},
+ {key:'business',zh:'经营创业',en:'Business',ja:'経営・起業'},
+ {key:'life',zh:'生活权益',en:'Daily Life',ja:'生活'}];
 const I18N={
 zh:{title:'日本政策雷达',tagline:'签证 · 永住 · 归化 — 政策变化，第一时间核实',latest:'最新动态',updated:'更新于',
  ks_title:'🔍 政策搜索引擎',ks_sub:'在全网索引中搜索日本签证与移民政策，一次最多 50 条。',ks_ph:'例如：経営管理ビザ 資本金 3000万円',ks_btn:'搜索',
  ks_searching:'搜索中…',ks_found:'找到 {n} 条结果',ks_none:'没有找到结果。',ks_error:'搜索失败（{e}），稍后再试。',sources:'来源',
  cta_title:'你的签证/永住/归化计划受影响吗？',cta_sub:'政策收紧期，个案判断比通用信息重要。吉源株式会社提供中日双语咨询与行政书士协作的个案方案。',cta_btn:'咨询吉源株式会社 →',
- about_title:'关于日本政策雷达',about_p:'跟踪日本出入国管理政策：经营管理签证、永住许可、特定技能与育成就劳、归化要件。每条动态经 ≥2 家来源核实，中英日三语发布。本站为信息整理，不构成法律意见；个案请咨询行政书士等专业人士。',
+ about_title:'关于日本政策雷达',about_p:'跟踪与在日外国人相关的日本政策：经营管理签证、永住许可、特定技能、归化、税务社保、房产置业、经营创业与生活权益。每条动态经 ≥2 家来源核实，中英日三语发布。本站为信息整理，不构成法律意见；个案请咨询行政书士等专业人士。',
  foot:'日本政策雷达 · Japan Policy Radar — 政策变化，第一时间核实',disclaimer:'免责声明：本站内容仅供信息参考，不构成法律意见。'},
 en:{title:'Japan Policy Radar',tagline:'Visas · Permanent Residence · Naturalization — verified first',latest:'Latest',updated:'Updated',
  ks_title:'🔍 Policy Search',ks_sub:'Search the web index for Japan visa and immigration policy, up to 50 results.',ks_ph:'e.g. Business Manager visa ¥30M capital',ks_btn:'Search',
  ks_searching:'Searching…',ks_found:'{n} results',ks_none:'No results.',ks_error:'Search failed ({e}). Try again later.',sources:'Sources',
  cta_title:'Does this affect your visa / PR / naturalization plan?',cta_sub:'In a tightening cycle, case-by-case judgment beats generic information. Yoshigen Co., Ltd. offers bilingual consulting with gyoseishoshi partners.',cta_btn:'Consult Yoshigen →',
- about_title:'About Japan Policy Radar',about_p:'Tracking Japan immigration policy: Business Manager visa, permanent residence, Specified Skilled Worker / Training Employment, naturalization. Every item verified by ≥2 sources, in Chinese, English and Japanese. Information only, not legal advice.',
+ about_title:'About Japan Policy Radar',about_p:'Tracking Japanese policy for foreign residents: Business Manager visa, permanent residence, Specified Skilled Worker, naturalization, tax & social insurance, property, business and daily life. Every item verified by ≥2 sources, in Chinese, English and Japanese. Information only, not legal advice.',
  foot:'Japan Policy Radar — verified first',disclaimer:'Disclaimer: information only, not legal advice.'},
 ja:{title:'日本政策レーダー',tagline:'ビザ・永住・帰化 — 政策変更をいち早く検証',latest:'最新動向',updated:'更新',
  ks_title:'🔍 政策検索',ks_sub:'日本のビザ・入管政策をウェブ索引から検索、最大50件。',ks_ph:'例：経営管理ビザ 資本金 3000万円',ks_btn:'検索',
  ks_searching:'検索中…',ks_found:'{n}件の結果',ks_none:'結果がありません。',ks_error:'検索に失敗しました（{e}）。',sources:'出典',
  cta_title:'あなたのビザ・永住・帰化計画に影響は？',cta_sub:'厳格化の局面では、一般情報より個別判断が重要です。吉源株式会社は行政書士と連携し、中日バイリンガルで個別相談に応じます。',cta_btn:'吉源株式会社に相談 →',
- about_title:'日本政策レーダーについて',about_p:'日本の出入国管理政策を追跡：経営・管理ビザ、永住許可、特定技能・育成就労、帰化要件。各項目は2つ以上の出典で検証し、中英日3言語で掲載。情報提供のみで、法的助言ではありません。',
+ about_title:'日本政策レーダーについて',about_p:'在住外国人に関わる日本の政策を追跡：経営・管理ビザ、永住許可、特定技能、帰化、税・社会保険、不動産、経営・起業、生活。各項目は2つ以上の出典で検証し、中英日3言語で掲載。情報提供のみで、法的助言ではありません。',
  foot:'日本政策レーダー — 政策変更をいち早く検証',disclaimer:'免責事項：本サイトは情報提供のみで、法的助言ではありません。'}};
 let LANG=localStorage.getItem('jpr-lang')||'zh';
 if(!I18N[LANG])LANG='zh';
