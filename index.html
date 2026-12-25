@@ -119,6 +119,7 @@ footer p{margin-bottom:8px}
       <label><span data-i18n="f_cat">咨询类别 *</span>
         <select id="f-cat" required>
           <option value="keiei"></option><option value="eiju"></option><option value="kika"></option>
+          <option value="zairyu-renew"></option><option value="zairyu-change"></option><option value="zairyu-apply"></option>
           <option value="tokutei"></option><option value="visa"></option><option value="tax"></option>
           <option value="property"></option><option value="business"></option><option value="life"></option>
           <option value="other"></option>
@@ -179,7 +180,7 @@ function setLang(l){LANG=l;localStorage.setItem('jpr-lang',l);
  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph');if(I18N[l][k])el.placeholder=I18N[l][k];});
  const loc=l==='zh'?'zh-CN':l==='ja'?'ja-JP':'en-US';
  document.getElementById('topbar-date').textContent=new Date().toLocaleDateString(loc,{year:'numeric',month:'long',day:'numeric',weekday:'long'});
- document.querySelectorAll('#f-cat option').forEach(o=>{o.textContent=o.value==='other'?I18N[l].other:catName(o.value);});
+ document.querySelectorAll('#f-cat option').forEach(o=>{o.textContent=I18N[l][o.value]||catName(o.value);});
  renderCats();renderGrid();}
 function catName(k){const c=CATS.find(c=>c.key===k);return c?c[LANG]:k;}
 function renderCats(){const box=document.getElementById('cats');box.innerHTML='';
