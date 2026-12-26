@@ -2,6 +2,78 @@
  "updated": "2026-12-26",
  "items": [
   {
+   "date": "2026-12-25",
+   "cat": "eiju",
+   "title": {
+    "zh": "永住·归化拟加日语生活学习：政府WG案最长620小时，2028年度试行",
+    "en": "Japanese/life-learning program proposed for permanent residence and naturalization: up to 620 hours, trial in FY2028",
+    "ja": "永住・帰化希望者に日本語・生活学習、最長620時間の政府WG案、2028年度試行へ"
+   },
+   "summary": {
+    "zh": "政府有识者工作组12月25日公布「日语·生活学习计划」报告：面向18岁以上中长期在留者（含家族滞在、定住者、日本人配偶等），入境前后及更新在留资格时确认受讲情况；希望永住或取得日本国籍者备有最长620小时课程并确认理解度。是否作为在留审查要件按资格类别再检讨，目标2028年度试行。",
+    "en": "A government working group reported on Dec 25 on a Japanese and daily-life learning program for medium/long-term residents aged 18+, including family-stay, long-term resident and spouse statuses. Those seeking permanent residence or naturalization would take up to 620 hours with comprehension checks; whether it becomes a screening requirement will be decided per status, with a trial aimed for FY2028.",
+    "ja": "政府の有識者ワーキンググループは12月25日、18歳以上の中長期在留者（家族滞在・定住者・日本人の配偶者等を含む）を対象とする日本語・生活学習プログラムの報告書を公表。永住や日本国籍取得の希望者には最長620時間のプログラムと理解度確認を用意し、審査要件とするかは在留資格ごとに検討、2028年度の試行を目指す。"
+   },
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261225/k00/00m/040/048000c"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://asahi.com/articles/ASVDS3FHQVDSUTIL029M.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "visa",
+   "title": {
+    "zh": "外国人接收意见书：社会可承受范围内、避免急增，政府3月前定基本方针",
+    "en": "Expert opinion: accept foreign residents within society's capacity, avoid rapid growth; basic policy by March",
+    "ja": "外国人受け入れ意見書：社会の受容範囲で急増回避、政府は3月までに基本方針"
+   },
+   "summary": {
+    "zh": "政府有识者会议工作组12月25日汇总意见书：外国人不得超出社会可承受范围而急剧增加；设上限等「量的管理」未下结论，要求不一概而论、按技能等细致讨论。就劳方面主张积极接收高度人才、人手不足型接收限于必要范围，政府将在本年度内（3月前）制定接收基本方针。",
+    "en": "The expert working group concluded on Dec 25 that foreign residents should not increase rapidly beyond society's capacity. It reached no verdict on quantitative caps, urging careful discussion by skill level rather than lumping everyone together: actively accept highly skilled workers, limit shortage-driven intake to what is necessary. The government will set its basic policy by March.",
+    "ja": "政府有識者会議のワーキンググループは12月25日、外国人が社会の受容範囲を超えて急激に増加しない受け入れを模索すべきとの意見書を公表。量的管理の是非は結論を避け、技能レベル等で丁寧に議論するよう求めた。高度人材は積極的に、人手不足対応は必要な範囲に限定し、政府は年度内（3月まで）に基本方針をまとめる。"
+   },
+   "sources": [
+    {
+     "name": "共同通信/Yahoo",
+     "url": "https://news.yahoo.co.jp/articles/b96e2f91b614b999fe305af07477cd12aebefc04"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://jiji.com/jc/article?g=pol&k=2026122500332"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "tokutei",
+   "title": {
+    "zh": "育成就劳日语讲习供给年约5万人，上限40.65万人的约八分之一",
+    "en": "Training Employment Japanese courses can serve ~50,000/year vs 406,500 cap",
+    "ja": "育成就労の日本語講習、提供可能は年約5万人、上限40万6500人の約8分の1"
+   },
+   "summary": {
+    "zh": "政府12月25日公布调查：2027年4月启动的育成就劳，日语讲习全国年供给约50,891人，约为接收上限406,500人的八分之一，92.2%可在线受讲。就劳前须A1合格或受讲100小时以上，入境后3年内再受讲100小时以上冲A2；政府称初期A1大体可覆盖，A2讲习枠可能不足。",
+    "en": "A government survey published Dec 25 found Japanese-course capacity for the Training Employment status starting April 2027 is about 50,891 people a year — roughly one-eighth of the 406,500 intake cap — with 92.2% available online. Workers need A1 or 100+ hours before starting, plus 100+ hours toward A2 within three years; officials say initial A1 demand is broadly covered but A2 capacity may fall short.",
+    "ja": "政府が12月25日に公表した調査では、2027年4月開始の育成就労向け日本語講習の提供可能人数は全国で年5万891人と、受け入れ上限40万6500人の約8分の1で、92.2％がオンライン受講可能。就労前にA1合格か100時間以上の講習、入国後3年でA2に向け100時間以上が必要で、政府は当初のA1はおおむねカバー可能だがA2向けは不足の恐れがあるとする。"
+   },
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261225/k00/00m/010/357000c"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "https://asahi.com/sp/articles/ASVDT2R7QVDTUTIL00QM.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "cat": "tax",
    "title": {
