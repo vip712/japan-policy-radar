@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-25",
+   "cat": "life",
+   "title": {
+    "zh": "マイナポータル遭非法访问：约30万人信息可能泄露，电子申请与法人设立一站式暂停",
+    "en": "Mynaportal breach: data of about 300,000 people may have leaked; e-applications and company-setup one-stop suspended",
+    "ja": "マイナポータル不正アクセス：約30万人分の情報漏えいか、電子申請と法人設立ワンストップ停止中"
+   },
+   "summary": {
+    "zh": "数字厅12月25日公布：12月19日检出非法访问，当天暂停マイナポータル电子申请（ぴったりサービス）与法人设立等一站式服务，在留手续申请API等也停止。可能泄露约30万人姓名住所等，其中マイナンバー约0.9万人、账户号约1.1万人，暂未确认二次被害；目标2027年1月尽早恢复，期间请用窗口或邮寄申请。",
+    "en": "The Digital Agency said on Dec 25 that unauthorized access detected on Dec 19 led to suspension of Mynaportal e-applications and the company-setup one-stop service, including the residence-procedure API. Data of about 300,000 people may have leaked, including My Numbers for about 9,000 and bank account numbers for about 11,000; no secondary damage is confirmed. Restoration is targeted as early as possible in January 2027; use counters or post meanwhile.",
+    "ja": "デジタル庁は12月25日、12月19日に検知した不正アクセスを受け、マイナポータルの電子申請と法人設立等ワンストップサービスを同日停止し、在留手続申請API等も止まっていると公表。氏名・住所等約30万人分、マイナンバー約0.9万人分、口座番号約1.1万人分が漏えいした可能性があり、二次被害は未確認。2027年1月の早期復旧を目指し、停止中は窓口・郵送での申請を求めている。"
+   },
+   "sources": [
+    {
+     "name": "デジタル庁",
+     "url": "https://digital.go.jp/press/20261225_01"
+    },
+    {
+     "name": "日本テレビ（NTV）",
+     "url": "https://news.ntv.co.jp/category/society/564255273b834586bfb7ac3e0362546b"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://news.yahoo.co.jp/articles/c554ef9b7c22d55e3e3615069fd18567955f281d"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "tax",
+   "title": {
+    "zh": "儿童·育儿支援金2027年度试算：平均每人每月约350日元，公司职员约650日元",
+    "en": "Child and child-rearing support levy FY2027 estimate: about ¥350/person/month on average, ¥650 for employees",
+    "ja": "子ども・子育て支援金2027年度試算：平均月約350円、被用者保険は約650円"
+   },
+   "summary": {
+    "zh": "こども家庭庁12月25日公布2027年度试算：随医疗保险费征收的「子ども・子育て支援金」总额约8000亿日元，加入者平均每人每月约350日元；公司职员等被用者保险平均每人约650日元（年收200万日元约242日元、400万约484日元、600万约725日元）。2028年度总额增至约1万亿日元，财源用于扩充儿童津贴等。",
+    "en": "The Children and Families Agency published FY2027 estimates on Dec 25: the child and child-rearing support levy collected with medical insurance premiums will total about ¥800 billion, averaging about ¥350 per insured person per month. Under employee insurance the average is about ¥650 (about ¥242 at ¥2m income, ¥484 at ¥4m, ¥725 at ¥6m). The total rises to about ¥1 trillion in FY2028 to fund expanded child allowances.",
+    "ja": "こども家庭庁は12月25日、医療保険料と合わせて徴収する子ども・子育て支援金の2027年度試算を公表。総額は約8千億円で加入者1人あたり平均月約350円、被用者保険では平均約650円（年収200万円で約242円、400万円で約484円、600万円で約725円）。2028年度は約1兆円に増え、児童手当の拡充などに充てられる。"
+   },
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "https://asahi.com/articles/ASVDT2H1KVDTUTFL005M.html"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261226/ddm/041/100/060000c"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "business",
+   "title": {
+    "zh": "东京都「紧急强化BCP实践促进助成金」12月25日开始募集：最高500万日元，1月27日截止",
+    "en": "Tokyo emergency BCP grant opened Dec 25: up to ¥5 million, applications close Jan 27",
+    "ja": "東京都「緊急強化BCP実践促進助成金」12月25日募集開始：上限500万円、1月27日締切"
+   },
+   "summary": {
+    "zh": "东京都与东京都中小企业振兴公社12月25日起募集「紧急强化BCP实践促进助成金」，支援都内中小企业购置发电机、便携电源、数据备份、止水板等防灾设备。单独型助成率中小企业3/4、小规模企业4/5，上限500万日元（申请下限10万日元）；经Jグランツ电子申请，截止2027年1月27日17时，需事先取得GビズID Prime（约需2-3周）。",
+    "en": "Tokyo and the Tokyo Metropolitan Small and Medium Enterprise Support Center opened the Emergency BCP Implementation Grant on Dec 25 for Tokyo SMEs buying generators, portable power, data-backup and flood-prevention equipment. The single-applicant rate is 3/4 (4/5 for small firms), capped at ¥5 million with a ¥100,000 minimum. Apply via J-Grants by 17:00 on Jan 27, 2027; a G Biz ID Prime account (about 2-3 weeks to obtain) is required in advance.",
+    "ja": "東京都と東京都中小企業振興公社は12月25日、発電機・ポータブル電源・データバックアップ・止水板などBCP実践設備の導入を支援する「緊急強化BCP実践促進助成金」の募集を開始。単独型の助成率は中小企業者3/4・小規模企業者4/5以内、上限500万円（申請下限10万円）。Jグランツによる電子申請で2027年1月27日17時締切、事前にGビズIDプライム（取得に2〜3週間）が必要。"
+   },
+   "sources": [
+    {
+     "name": "東京都中小企業振興公社",
+     "url": "https://tokyo-kosha.or.jp/support/josei/setsubijosei/kinkyubcp.html"
+    },
+    {
+     "name": "INTERNET Watch",
+     "url": "https://internet.watch.impress.co.jp/docs/news/2166850.html"
+    },
+    {
+     "name": "J-Net21（中小機構）",
+     "url": "https://j-net21.smrj.go.jp/snavi2/articles/198597"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "cat": "eiju",
