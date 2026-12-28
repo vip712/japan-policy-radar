@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "date": "2026-12-26",
+   "cat": "property",
+   "title": {
+    "zh": "东京民泊监管扩大：23区中18区已强化或拟强化条例，丰岛区营业上限降至年120天",
+    "en": "Tokyo tightens minpaku rules: 18 of 23 wards have strengthened or plan to strengthen ordinances; Toshima caps operation at 120 days a year",
+    "ja": "東京の民泊規制拡大：23区中18区が条例を強化・検討、豊島区は営業上限を年120日に短縮"
+   },
+   "summary": {
+    "zh": "每日新闻12月26日报道，东京23区中，针对管理者非常驻的「不在型」民泊和住宅区营业加强限制的区，加上已施行相关条例的区，预计共18区，东京都也在研究新设条例。作为先行案例，丰岛区12月16日起施行强化条例：营业日数上限由年180天降至120天，住宅区和学校周边等约七成区域限制新开业，且对既有经营者一律适用。在东京经营或投资民泊者须逐区确认条例。",
+    "en": "The Mainichi reported on Dec 26 that 18 of Tokyo's 23 wards, including those with ordinances already in force, are set to tighten restrictions on unattended minpaku and operations in residential areas, while the metropolitan government is also considering a new ordinance. As a leading case, Toshima Ward's strengthened ordinance took effect on Dec 16: the operating cap fell from 180 to 120 days a year, new openings are restricted in about 70% of the ward including residential and school areas, and the rules apply to existing operators too. Anyone operating or investing in Tokyo minpaku should check each ward's ordinance.",
+    "ja": "毎日新聞は12月26日、東京23区で管理者不在型民泊や住宅地での営業制限を強める区が、既に関連条例を施行した区を含め計18区となる見込みで、都も条例新設を検討していると報じた。先行例として豊島区は12月16日から強化条例を施行し、営業日数の上限を年180日から120日に短縮、住宅地や学校周辺など約7割のエリアで新規開業を制限し、既存事業者にも一律適用する。東京で民泊を営む・投資する場合は区ごとの条例確認が必要だ。"
+   },
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261227/ddl/k13/040/005000c"
+    },
+    {
+     "name": "TBS NEWS DIG",
+     "url": "https://news.yahoo.co.jp/articles/be5373332423e5ddb8df81a661ad3736bad49b69"
+    },
+    {
+     "name": "産経新聞",
+     "url": "https://sankei.com/article/20261214-MG6H25RJSBAQVHKHZHDWZBDT4U"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cat": "tax",
+   "title": {
+    "zh": "2027年度预算案内阁会议决定：总额151.7万亿日元，就业者支援金最高年2.7万日元",
+    "en": "FY2027 budget approved by Cabinet: ¥151.7 trillion total; worker support benefit up to ¥27,000 a year",
+    "ja": "2027年度予算案を閣議決定：総額151.7兆円、就業者支援金は最大年2.7万円"
+   },
+   "summary": {
+    "zh": "政府12月25日内阁会议决定2027年度预算案，一般会计总额151兆6587亿日元，连续3年创新高，社会保障相关费首次突破40万亿日元。与在日居民直接相关的是新设「就业者负担减轻支援金」：2027年度计入约5000亿日元，对象为年收56万至480万日元的劳动者约3400万人，最高每人年2.7万日元（较此前说明增2000日元），原则上年收112万至280万日元者可领满额。预算同时写入高额疗养费自付上调等医疗费抑制措施。",
+    "en": "The Cabinet approved the FY2027 budget on Dec 25, with general-account spending of ¥151.66 trillion, a record for the third straight year, and social security spending topping ¥40 trillion for the first time. Most relevant to residents is the new worker burden-relief benefit: about ¥500 billion is budgeted for FY2027, covering roughly 34 million workers earning ¥560,000 to ¥4.8 million, paying up to ¥27,000 per person a year (¥2,000 more than previously explained), with full payment in principle for those earning ¥1.12 million to ¥2.8 million. The budget also raises out-of-pocket caps under the high-cost medical care system.",
+    "ja": "政府は12月25日、一般会計総額151兆6587億円の2027年度予算案を閣議決定した。3年連続で過去最大となり、社会保障関係費は初めて40兆円を超えた。在住者に直接関わる新制度「就業者負担軽減支援金」は27年度分で約5000億円が計上され、年収56万～480万円の勤労者約3400万人が対象、1人あたり最大年2万7000円（従来説明より2000円増）で、原則として年収112万～280万円の人が満額を受け取れる。予算には高額療養費の自己負担引き上げなど医療費抑制策も盛り込まれた。"
+   },
+   "sources": [
+    {
+     "name": "読売新聞",
+     "url": "https://news.yahoo.co.jp/articles/3a2f49cfd1c889ba97bc31dfb7b884ec41dce61e"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://jiji.com/jc/article?g=eco&k=2026122500240"
+    },
+    {
+     "name": "読売新聞（支援金）",
+     "url": "https://yomiuri.co.jp/economy/20261224-GYT1T00284"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "cat": "life",
