@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "date": "2026-12-28",
+   "cat": "life",
+   "title": {
+    "en": "Mynaportal fully offline over New Year: Dec 29 00:00 to Jan 4 08:30; helpline open through the holidays",
+    "ja": "マイナポータル年末年始に全面停止：12月29日0時～1月4日8時30分、問い合わせは年末年始も受付",
+    "zh": "マイナポータル年末年始全停：12月29日0时至1月4日8时30分，咨询热线假期照常"
+   },
+   "summary": {
+    "en": "The Digital Agency said on Dec 28 that Mynaportal online resident services (moving, passport and pension applications) suspended after unauthorized access are still being restored, targeting as early as possible in January 2027. Separately, planned maintenance takes Mynaportal fully offline from 00:00 on Dec 29 to 08:30 on Jan 4. The My Number helpline (0120-950178) stays open Dec 29-Jan 3, 09:30-17:30; use municipal counters for urgent procedures.",
+    "ja": "デジタル庁は12月28日、不正アクセスで一部停止中のマイナポータルのオンライン住民サービス（引っ越し・パスポート・年金等の申請）は2027年1月の早期復旧を目指すと発表。あわせて計画メンテナンスのためマイナポータル全般が12月29日0時から1月4日8時30分まで利用できない。マイナンバー総合フリーダイヤル（0120-950178）は12月29日～1月3日の9時30分～17時30分も受け付ける。急ぎの手続きは自治体窓口へ。",
+    "zh": "数字厅12月28日宣布，因非法访问而部分停止的マイナポータル在线住民服务（搬家、护照、年金等申请）仍在恢复中，目标2027年1月尽早恢复；同时原定维护使マイナポータル全般于12月29日0时至1月4日8时30分停用。マイナンバー综合免费热线（0120-950178）12月29日至1月3日9时30分至17时30分照常受理，紧急手续请赴自治体窗口。"
+   },
+   "sources": [
+    {
+     "name": "共同通信/Yahoo",
+     "url": "https://news.yahoo.co.jp/articles/d2695a39e534697082ca9aeab77275cf24e05e34"
+    },
+    {
+     "name": "デジタル庁（マイナポータル）",
+     "url": "https://services.digital.go.jp/mynaportal/news/c5621388-33cd-4b25-9a81-9eeccc6774b1"
+    },
+    {
+     "name": "東京新聞",
+     "url": "https://tokyo-np.co.jp/article/537983"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "cat": "property",
@@ -210,6 +238,34 @@
    ]
   },
   {
+   "date": "2026-12-25",
+   "cat": "property",
+   "title": {
+    "en": "Flat 35 discount widened: first-5-years rate cut cap rises from 1.0% to 1.5% from April 2027",
+    "ja": "フラット35の金利優遇拡充：2027年4月から当初5年の下げ幅上限1.0％→1.5％",
+    "zh": "フラット35优惠扩大：2027年4月起最初5年利率下调上限由1.0%升至1.5%"
+   },
+   "summary": {
+    "en": "The transport ministry unveiled a mortgage package on Dec 25: from April 2027, Flat 35's first-five-years rate discount (based on children and housing performance) widens from a 1.0% cap to 1.5%, with more eligible homes and about ¥29 billion in the FY2027 budget. The government will also support new products such as a lower-rate 10-year fixed loan and capped variable-rate loans, targeting market launch from spring to autumn 2027.",
+    "ja": "国土交通省は12月25日、住宅ローン対策パッケージを発表。長期固定型「フラット35」は2027年4月から、子どもの人数や住宅性能に応じた当初5年間の金利引き下げ幅の上限が1.0％から1.5％に拡大し、対象住宅も増える。2027年度予算に関連費用約290億円を計上。当初10年の金利を抑えた新商品や上限付き変動型の開発も支援し、2027年春から秋の市場投入を目指す。",
+    "zh": "国土交通省12月25日公布住宅贷款对策包：长期固定利率「フラット35」自2027年4月起，依子女人数与住宅性能等适用的最初5年利率下调上限由1.0%扩大至1.5%，适用住宅范围也扩大，2027年度预算计入约290亿日元。政府还将支援开发最初10年利率更低的新型固定贷款及带上限的变动利率产品，目标2027年春至秋投放市场。"
+   },
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261225/k00/00m/020/355000c"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://yomiuri.co.jp/economy/20261225-GYT1T00380"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "https://asahi.com/sp/articles/ASVDT13BSVDTULFA010M.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "cat": "tax",
    "title": {
@@ -230,6 +286,34 @@
     {
      "name": "小松税理士事務所",
      "url": "https://komatsu-taxoffice.com/blog/article-kokugai-shinzoku-fuyou-koujo.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "property",
+   "title": {
+    "en": "Foreigners acquired 3,649 properties near security-sensitive facilities (3.0%); China top for third year",
+    "ja": "重要施設周辺の外国人の土地・建物取得3649件、全体の3.0％、中国が3年連続最多",
+    "zh": "安保重要设施周边外国人取得土地建筑3649件，占3.0%，中国连续3年最多"
+   },
+   "summary": {
+    "en": "The Cabinet Office reported on Dec 22 that in FY2025 foreigners and foreign entities acquired 1,844 land parcels and 1,805 buildings — 3,649 in total — in the 586 monitored zones around Self-Defense Force bases, nuclear plants and border islands, 3.0% of all 120,591 transactions, roughly flat from 3.1%. China (including Hong Kong) led with 1,688 cases, 46% of foreign acquisitions, for the third straight year, across 37 prefectures. Purchases in special monitored zones require prior notification — check zoning before buying.",
+    "ja": "内閣府は12月22日、2025年度の調査結果を公表。自衛隊基地や原発など安全保障上重要な施設の周辺・国境離島の注視区域（586カ所）で、外国人・外国法人による取得は土地1844件・建物1805件の計3649件、全取引12万591件の3.0％で前年度3.1％からほぼ横ばい。国・地域別では中国（香港含む）が1688件で外国取得の46％を占め3年連続最多、37都道府県で確認された。特別注視区域では事前届出が必要なため、購入前に区域指定の確認を。",
+    "zh": "内阁府12月22日公布2025年度调查：自卫队基地、核电站等安保重要设施周边及国境离岛的注视区域（586处）内，外国人及外国法人取得土地1844件、建筑1805件，合计3649件，占全部交易120,591件的3.0%，与上年度3.1%大体持平。国别以中国（含香港）1688件居首、占外国取得的46%，连续3年最多；涉及37个都道府县。在特别注视区域买房须事前申报，置业前先查区域指定。"
+   },
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://jiji.com/jc/article?g=pol&k=2026122200400"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261222/kyd/00m/010/016000c"
+    },
+    {
+     "name": "日テレNEWS",
+     "url": "https://news.yahoo.co.jp/articles/a3705d871094eca901c501d074d7a51d98862c06"
     }
    ]
   },
@@ -302,6 +386,30 @@
     {
      "name": "朝日新聞",
      "url": "https://www.asahi.com/sp/articles/ASV3W04WZV3WUTIL002M.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "visa",
+   "title": {
+    "en": "From Jan 2027, arrival card asks whether you intend to obey Japanese laws; re-entrants included",
+    "ja": "2027年1月から入国カードに「法令を守る意思」確認、再入国者も対象",
+    "zh": "2027年1月起入境卡新增「是否愿意遵守日本法令」，再入境者同样适用"
+   },
+   "summary": {
+    "en": "From January 2027 the immigration agency adds a yes/no question to the foreign arrival card: 'Do you intend to comply with Japanese laws and regulations?' Those answering no will be questioned, and entry will be refused if officers judge they lack intent to comply. The same question is added to the re-entry record used by resident foreigners including permanent residents; the Justice Ministry planned to revise the ordinance in late December. If you travel over New Year and return in January, check the option positions carefully to avoid a mistaken tick.",
+    "ja": "出入国在留管理庁は2027年1月から、外国人入国記録（入国カード）に「日本の法令を遵守する意思はありますか」との質問を追加し、はい／いいえで回答させる。「いいえ」の場合は入国審査官が意図を確認し、遵守する意思がないと判断されれば入国は認められない。永住者など在留外国人の再入国記録にも同じ質問が加わり、法務省は12月下旬に関係省令を改正する予定。年末年始に出国し年明けに戻る人は選択肢の位置を確認し、誤記入に注意を。",
+    "zh": "入管厅自2027年1月起在外国人入境记录（入境卡）新增问题「你有遵守日本法令的意愿吗」，以是/否作答；答「否」者将被入境审查官追问，若判断为无遵守意愿将不予入境。永住者等在日外国人再入境时提交的记录同样新增此问，法务省原定12月下旬修订相关省令。年末年始出境、年后返回者填写时务必看清选项位置，勿误勾。"
+   },
+   "sources": [
+    {
+     "name": "読売新聞",
+     "url": "https://yomiuri.co.jp/politics/20261204-GYT1T00128"
+    },
+    {
+     "name": "朝鮮日報（日本語版）",
+     "url": "https://biz.chosun.com/jp/jp-international/2026/12/28/7R3MUCC2B5EVLBLUWA3WVNWRJI"
     }
    ]
   },
