@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-30",
+   "cat": "property",
+   "title": {
+    "en": "January 2027 mortgage rates: three major banks cut 10-year fixed, Resona raises variable to 1.500%",
+    "ja": "2027年1月の住宅ローン金利：10年固定は3行が引き下げ、りそなは変動型を1.500％に引き上げ",
+    "zh": "2027年1月住宅贷款利率：三大银行下调10年固定利率，りそな浮动利率升至1.500%"
+   },
+   "summary": {
+    "en": "Japan's five major banks announced on Dec 30 the mortgage rates applying from January 2027. Best 10-year fixed rates were cut by 0.030-0.160 points at three banks (MUFG 3.430%, Mizuho 3.350%, Sumitomo Mitsui Trust 4.275%); SMBC held at 3.600% and Resona raised by 0.330 points to 4.145%. For variable rates, Resona raised its best rate by 0.250 points to 1.500% while the other four held at 1.275-1.775%; Asahi notes all five left their base (posted) variable rates unchanged, so the rise is in Resona's applied preferential rate, not the base rate.",
+    "ja": "国内大手5銀行は12月30日、2027年1月に適用する住宅ローン金利を発表した。10年固定型の最優遇金利は3行が0.030～0.160％引き下げ（三菱UFJ3.430％、みずほ3.350％、三井住友信託4.275％）、三井住友は3.600％で据え置き、りそなは0.330％引き上げて4.145％とする。変動型はりそなが最優遇金利を0.250％引き上げて1.500％とし、残る4行は1.275～1.775％で据え置いた。朝日新聞によれば変動型の基準金利（店頭表示金利）は5行とも据え置きで、りそなの引き上げは適用される優遇金利の変更である。",
+    "zh": "日本五大银行12月30日公布2027年1月起适用的住宅贷款利率。10年固定最优惠利率三家下调0.030～0.160个百分点（三菱UFJ 3.430%、みずほ 3.350%、三井住友信託 4.275%），三井住友维持3.600%，りそな上调0.330个百分点至4.145%。浮动利率方面，りそな最优惠利率上调0.250个百分点至1.500%，其余四家维持1.275～1.775%；据朝日新闻，五家浮动利率基准利率（店头表示利率）均未上调，りそな此次上调的是实际适用的优惠利率。"
+   },
+   "sources": [
+    {
+     "name": "共同通信/47NEWS",
+     "url": "https://47news.jp/15453839.html"
+    },
+    {
+     "name": "産経新聞",
+     "url": "https://sankei.com/article/20261230-UGIKUEM6HROUXBOKVWM46N6PDU"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "https://asahi.com/articles/DA3S16618156.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "visa",
+   "title": {
+    "en": "JESTA advance entry screening: FY2027 budget earmarks ¥33.9 billion ahead of FY2028 launch",
+    "ja": "外国人入国の事前審査「JESTA」：2028年度導入に向け27年度予算案に339億円",
+    "zh": "外国人入境事前审查JESTA：2028年度启用，2027年度预算案编列339亿日元"
+   },
+   "summary": {
+    "en": "The government is preparing to launch JESTA (Japan Electronic System for Travel Authorization), an advance screening system for foreign nationals, during fiscal 2028 (from April 2028), under the revised immigration law enacted in May 2026. The FY2027 budget plan earmarks ¥33.9 billion for its introduction, up sharply from ¥7.8 billion in the FY2025 supplementary budget and ¥4.4 billion in the FY2026 initial budget. Screening will target short-term visitors from visa-exempt countries and regions, who must apply online before each trip; airlines will check approval at check-in, and the fee is still undecided, with the tourism industry urging a level below the US ESTA's roughly $40.",
+    "ja": "政府は、2026年5月に成立した改正入管法に基づき、外国人の入国可否を来日前に審査する電子渡航認証制度「JESTA」を2028年度中（2028年4月以降）に開始する準備を進めている。2027年度予算案には導入経費として339億円が計上され、2025年度補正予算の78億円、2026年度当初予算の44億円から大幅に増えた。対象は査証免除国・地域からの短期滞在者で、渡航のたびにオンライン申請が必要となり、航空会社が搭乗手続き時に認証の有無を確認する。手数料は未定で、観光業界は米国ESTAの約40ドルより低い水準を求めている。",
+    "zh": "政府正依据2026年5月通过的修订入管法，准备在2028年度内（2028年4月起）启用外国人入境事前审查制度JESTA（电子渡航认证）。2027年度预算案为其编列339亿日元导入经费，较2025年度补充预算的78亿日元、2026年度初始预算的44亿日元大幅增加。审查对象为免签国家和地区的短期滞在者，每次赴日均须事前在线申请，航空公司将在值机时确认认证状态；手续费尚未确定，旅游业界要求低于美国ESTA约40美元的水平。"
+   },
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://jiji.com/jc/article?g=pol&k=2026122900534"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://japantimes.co.jp/news/2026/12/29/japan/society/jesta-entry-screening-system"
+    },
+    {
+     "name": "Newsis（韓国）",
+     "url": "https://newsis.com/view/NISX20261230_0003929091"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "cat": "life",
