@@ -330,9 +330,9 @@
     "ja": "国外親族の扶養控除、令和9年度改正大綱で16〜29歳・70歳以上も送金38万円が条件に"
    },
    "summary": {
-    "zh": "令和9年度税制改正大纲提出：国外居住亲属的扶养控除，16–29岁与70岁以上也须满足年送金38万日元条件（现行主要针对30–69岁）。靠汇款扶养国内父母子女抵税的在日华人，须保留送金记录并重新评估。",
-    "en": "The FY2027 tax reform outline would extend the ¥380,000/year remittance condition for dependent deductions to overseas relatives aged 16–29 and 70+. Residents supporting family abroad should keep remittance records and reassess.",
-    "ja": "令和9年度税制改正大綱は、国外居住親族の扶養控除について16〜29歳と70歳以上にも年38万円の送金条件を求める方針。海外の家族を扶養する在住者は送金記録の保管と見直しを。"
+    "zh": "令和9年度税制改正大纲提出：国外居住亲属的扶养控除，16–29岁与70岁以上也将适用现行30–69岁的三选一条件——留学、障害者、或年送金38万日元以上，三者均不满足者除外。适用于2028年分以后的所得税（住民税为2029年度以后），大纲尚待立法。靠汇款扶养海外亲属抵税者须保留送金记录并重新评估。",
+    "en": "The FY2027 tax reform outline would extend the current age 30–69 test to overseas relatives aged 16–29 and 70+: studying abroad, disability, or remittances of ¥380,000+/year — meeting none excludes them. Applies to income tax from 2028 (resident tax from FY2029); the outline still needs legislation.",
+    "ja": "令和9年度税制改正大綱は、国外居住親族の扶養控除について、16〜29歳と70歳以上にも現行30〜69歳の三要件（留学・障害者・年38万円以上の送金）のいずれかを求める方針。令和10年分以後の所得税（住民税は令和11年度以後）に適用され、立法が前提。"
    },
    "sources": [
     {
@@ -417,7 +417,7 @@
     },
     {
      "name": "出入国在留管理庁",
-     "url": "https://forward.or.jp/news/isa-jp-20261222"
+     "url": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html"
     }
    ]
   },
