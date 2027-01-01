@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2026-12-31",
+   "cat": "visa",
+   "title": {
+    "zh": "入境卡「遵守法令意愿」问题施行日确定：2027年1月29日起，再入境者同样适用",
+    "en": "Arrival-card law-compliance question confirmed for Jan 29, 2027; re-entrants included",
+    "ja": "入国カード「法令遵守の意思」質問、2027年1月29日施行が確定、再入国者も対象"
+   },
+   "summary": {
+    "zh": "法务省令第56号已于2026年12月28日在官报公布，确定自2027年1月29日起，外国人入境记录（入境卡）新增「你有遵守日本法令的意愿吗」是/否问题，永住者等在日外国人再入境时提交的再入境记录同样新增此问，特别永住者仍为签名即可。此前本站12月4日条目仅称2027年1月起实施，现施行日已明确为1月29日，1月29日前返回者不受此变更影响；旧样式用纸当分之间仍可使用。",
+    "en": "Justice Ministry Ordinance No. 56 was promulgated in the Official Gazette on Dec 28, 2026, confirming that from Jan 29, 2027 the foreign arrival card adds a yes/no question: 'Do you intend to comply with Japanese laws and regulations?' The re-entry record used by resident foreigners including permanent residents gains the same question; special permanent residents still only sign. This site's Dec 4 item said only 'from January 2027'; the effective date is now fixed as Jan 29, so those returning before then are unaffected, and old-form cards remain usable for the time being.",
+    "ja": "法務省令第56号が2026年12月28日に官報で公布され、2027年1月29日から外国人入国記録（入国カード）に「あなたは、日本の法令を遵守する意思はありますか」との質問が加わることが確定した。永住者など在留外国人の再入国記録にも同じ質問が追加され、特別永住者は従来どおり署名のみ。本サイト12月4日の記事では「2027年1月から」としていたが、施行日は1月29日に確定し、それ以前に戻る人は対象外。旧様式の用紙も当分の間使用できる。"
+   },
+   "sources": [
+    {
+     "name": "官報（法務省令第56号）",
+     "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820002f.html"
+    },
+    {
+     "name": "HKTV News",
+     "url": "https://hktvnews.com/japan-entry-card-law-question-2027"
+    },
+    {
+     "name": "前田国際行政書士事務所",
+     "url": "https://maeda-int.com/nyukoku-kiroku-houreijunshu-2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "cat": "property",
