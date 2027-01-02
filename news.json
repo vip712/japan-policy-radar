@@ -1,6 +1,82 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-02",
+   "cat": "visa",
+   "title": {
+    "zh": "新在留资格「企业内转勤2号」1月4日起窗口受理认定证明书申请，4月1日起可入境",
+    "en": "New Intra-company Transferee No. 2 status: COE window applications open Jan 4, entry from Apr 1, 2027",
+    "ja": "新在留資格「企業内転勤2号」、認定証明書の窓口申請は1月4日から、上陸は4月1日以降"
+   },
+   "summary": {
+    "zh": "入管厅已公布2027年4月1日新设的在留资格「企业内转勤2号」申请指南：海外事业所职员为修得技能、技术或知识，限期转勤至日本事业所接受讲习并从事相关业务，在留期间为不超过1年的指定期间。在留资格认定证明书的窗口申请自2027年1月4日起先行受理，线上申请及资格变更、更新、取得申请自4月1日起受理；即使提前拿到认定证明书，也只能在4月1日以后以该资格入境。",
+    "en": "The Immigration Services Agency has published application guidance for the new Intra-company Transferee No. 2 status taking effect Apr 1, 2027: staff of an overseas office transfer for a fixed period to a Japanese office to receive training and work in the related skill, technology or knowledge, for a designated stay of up to one year. Certificate-of-eligibility applications open at regional immigration counters on Jan 4, 2027, while online filing and change/renewal/acquisition applications start Apr 1; even with an early certificate, entry under this status is only permitted on or after Apr 1.",
+    "ja": "出入国在留管理庁は、2027年4月1日に新設される在留資格「企業内転勤2号」の申請案内を公表した。外国事業所の職員が技能・技術・知識を修得するため、期間を定めて日本の事業所に転勤し、講習を受けて関連業務に従事するもので、在留期間は1年を超えない範囲で指定される。在留資格認定証明書の窓口申請は2027年1月4日から先行受付し、オンライン申請と変更・更新・取得の申請は4月1日から。証明書を早く受けても、この資格で上陸できるのは4月1日以降に限られる。"
+   },
+   "sources": [
+    {
+     "name": "出入国在留管理庁",
+     "url": "https://www.moj.go.jp/isa/applications/status/intracompanytransfee_2.html"
+    },
+    {
+     "name": "JAEFN 外国人雇用支援",
+     "url": "https://support.jaefn.or.jp/article/kigyounai_tenkin_2gou"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "tax",
+   "title": {
+    "zh": "防卫特别所得税1月1日起征收：所得税额加征1%，复兴特别所得税降至1.1%，合计仍为2.1%",
+    "en": "Defense special income tax starts Jan 1: 1% surcharge offset by reconstruction tax cut to 1.1%, total stays 2.1%",
+    "ja": "防衛特別所得税が1月1日から開始：所得税額に1％上乗せ、復興特別所得税は1.1％へ、合計2.1％は維持"
+   },
+   "summary": {
+    "zh": "自2027年1月1日以后产生的所得起，新设防卫特别所得税，按所得税额的1%加征；同时复兴特别所得税由2.1%降至1.1%，两者合计仍为所得税额的2.1%，当下实际缴纳额不变。代价是复兴特别所得税的征收期间延长10年，至2047年12月31日；1月以后支付的工资改用令和9年分源泉征收税额表计算预扣。",
+    "en": "For income arising on or after Jan 1, 2027, a new defense special income tax adds 1% of the income-tax amount, while the reconstruction special income tax falls from 2.1% to 1.1%, so the combined surcharge stays at 2.1% and current payments are unchanged. In exchange, the reconstruction tax period is extended by 10 years to Dec 31, 2047; salaries paid from January are withheld using the 2027 (Reiwa 9) withholding tax table.",
+    "ja": "2027年1月1日以後に生ずる所得から、所得税額の1％を上乗せする防衛特別所得税が新設された。同時に復興特別所得税は2.1％から1.1％に引き下げられ、合計は所得税額の2.1％のままで、当面の納付額は変わらない。その代わり復興特別所得税の課税期間は10年延長され2047年12月31日までとなり、1月以後に支払う給与は令和9年分の源泉徴収税額表で天引きされる。"
+   },
+   "sources": [
+    {
+     "name": "国税庁",
+     "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1000.htm"
+    },
+    {
+     "name": "共同通信（Yahoo!ニュース）",
+     "url": "https://news.yahoo.co.jp/articles/de4e1ed7ba9d6e95d0924566b34afff3de02c72b"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "life",
+   "title": {
+    "zh": "「儿童NISA」2027年1月启动：0至17岁可开户，年投资上限60万日元，非课税持有上限600万日元",
+    "en": "Children's NISA launches in January 2027: ages 0-17, ¥600,000 a year, ¥6 million tax-free holding cap",
+    "ja": "「こどもNISA」2027年1月に開始：0〜17歳が対象、年間60万円・非課税保有限度額600万円"
+   },
+   "summary": {
+    "zh": "2027年1月起，NISA定投枠的年龄要件取消，0至17岁儿童也可开户投资（通称儿童NISA）：每年投资上限60万日元，非课税持有上限600万日元，投资对象为适合长期定投分散的指定投资信托。12岁以后，在取得孩子同意等要件下，亲权者等可提取资金用于孩子本人；满18岁后转入成人NISA。在日外国人家庭为子女开户前，仍须向金融机构确认在留与居住等开户条件。",
+    "en": "From January 2027 the age requirement for the NISA installment (tsumitate) quota is abolished, so children aged 0-17 can hold accounts (the so-called Children's NISA): up to ¥600,000 invested per year and a ¥6 million tax-free holding cap, in designated investment trusts suited to long-term diversified installment investing. From age 12, a parent or guardian may withdraw funds for the child under conditions including the child's consent, and the account moves to adult NISA at 18. Foreign-resident families should confirm residence and account-opening conditions with the financial institution before opening an account for a child.",
+    "ja": "2027年1月からNISAつみたて投資枠の年齢要件が撤廃され、0〜17歳の子どもも口座を開けるようになった（いわゆる「こどもNISA」）。年間投資枠は60万円、非課税保有限度額は600万円で、対象は長期の積立・分散投資に適した一定の投資信託。12歳以降は、子の同意など一定の要件の下で親権者等が子のために払い出すことができ、18歳で大人のNISAへ移行する。在留外国人の家庭は、子どもの口座開設前に在留・居住などの条件を金融機関に確認する必要がある。"
+   },
+   "sources": [
+    {
+     "name": "金融庁",
+     "url": "https://www.fsa.go.jp/news/r7/sonota/20251226-2/01.pdf"
+    },
+    {
+     "name": "ハフポスト日本版（Yahoo!ニュース）",
+     "url": "https://news.yahoo.co.jp/articles/45fa31551967abe70f4345348e72d9ec2a4a52d8"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://yomiuri.co.jp/otekomachi/20261026-GYT8T00036"
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "cat": "visa",
